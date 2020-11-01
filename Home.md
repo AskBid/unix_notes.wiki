@@ -1,0 +1,19 @@
+to inspect what's running on port 3000
+```bash
+lsof -i :3000  
+```
+or
+```bash
+ps aux | grep 3000)
+```
+
+```bash
+  COMMAND PID USER FD TYPE DEVICE SIZE/OFF NODE NAME 
+  ruby 9639 matteo 28u IPv4 0x89939df84558ba7 0t0 TCP localhost:hbci (LISTEN) 
+  ruby 9639 matteo 29u IPv6 0x89939dfa2ef1897 0t0 TCP localhost:hbci (LISTEN)
+```
+
+Kill the process running by doing kill -9 <PID_HERE>
+```bash
+kill -9 9639
+```
