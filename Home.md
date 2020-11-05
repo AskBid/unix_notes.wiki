@@ -1,3 +1,5 @@
+***
+
 to inspect what's running on port 3000
 ```bash
 lsof -i :3000  
@@ -17,3 +19,5 @@ Kill the process running by doing kill -9 <PID_HERE>
 ```bash
 kill -9 9639
 ```
+
+***
