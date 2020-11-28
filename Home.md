@@ -21,3 +21,7 @@ kill -9 9639
 ```
 
 ***
+get all the commands used in the terminal.
+```
+$ history 0 | grep rails
+```
