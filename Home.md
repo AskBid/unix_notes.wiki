@@ -25,3 +25,20 @@ get all the commands used in the terminal.
 ```
 $ history 0 | grep rails
 ```
+
+***
+
+suppress shell/terminal messages for command
+
+To suppress STDOUT:
+```
+yourcommand  1>/dev/null 
+```
+To supress STDERR
+```
+yourcommand  2>/dev/null
+```
+Since bash 4 you can suppress both:
+```
+yourcommand &>/dev/null
+```
