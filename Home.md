@@ -20,6 +20,19 @@ Kill the process running by doing kill -9 <PID_HERE>
 kill -9 9639
 ```
 
+```
+pgrep command
+```
+Looks through the currently running bash processes on Linux and lists the process IDs (PID) on screen.
+```
+pidof command
+``` 
+Find the process ID of a running program on Linux or Unix-like system
+```
+ps command
+```
+Get information about the currently running Linux or Unix processes, including their process identification numbers (PIDs).
+
 ***
 get all the commands used in the terminal.
 ```
