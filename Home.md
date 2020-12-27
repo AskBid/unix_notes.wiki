@@ -1,3 +1,9 @@
+## How To Check if a Port is Free
+```
+netstat -a -n -o | find "8080"
+```
+A list of processes using port 8080 are displayed.  
+
 ***
 
 to inspect what's running on port 3000
