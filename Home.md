@@ -1,3 +1,10 @@
+disk space:
+```
+df -h
+```
+
+***
+
 ## How To Check if a Port is Free
 ```
 netstat -a -n -o | find "8080"
