@@ -1,4 +1,12 @@
-disk space:
+## Services
+
+```
+service --status-all
+```
+
+***
+
+## disk space:
 ```
 df -h
 ```
