@@ -22,6 +22,11 @@ A list of processes using port 8080 are displayed.
 ***
 
 to inspect what's running on port 3000
+
+```
+sudo lsof -i -P -n | grep LISTEN
+```
+
 ```bash
 lsof -i :3000  
 ```
