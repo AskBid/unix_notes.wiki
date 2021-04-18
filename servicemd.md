@@ -1,4 +1,4 @@
-
+[video](https://youtu.be/fYQBvjYQ63U)
 ```
   142  vim service-db-sync.sh
   143  chmod +x service-db-sync.sh 
