@@ -1,32 +1,26 @@
 [video](https://youtu.be/fYQBvjYQ63U)
 
-I have created a `vim ~/.bashrc` command to start cardano-db-sync:
-```bash
-startdbsync() {
-        export PGPASSFILE=/home/sergio/cardano-db-sync/config/pgpass-mainnet
-        cmd=(
-                /home/sergio/cardano-db-sync/db-sync-node/bin/cardano-db-sync
-                --config /home/sergio/cardano-db-sync/config/mainnet-config.yaml
-                --socket-path /home/sergio/cardano-node/state-node-mainnet/node.socket
-                --state-dir /home/sergio/cardano-db-sync/ledger-state/mainnet
-                --schema-dir /home/sergio/cardano-db-sync/schema
-        )
-        ${cmd[*]}
-}
-
-```
-`source ~/.bashrc` then created a script for the service `vim service-db-sync.sh`:
+create a script for the service `vim service-db-sync.sh`:
 ```bash
 #!/bin/bash
-startdbsync
+export PGPASSFILE=/home/sergio/cardano-db-sync/config/pgpass-mainnet
+cmd=(
+  /home/sergio/cardano-db-sync/db-sync-node/bin/cardano-db-sync
+  --config /home/sergio/cardano-db-sync/config/mainnet-config.yaml
+  --socket-path /home/sergio/cardano-node/state-node-mainnet/node.socket
+  --state-dir /home/sergio/cardano-db-sync/ledger-state/mainnet
+  --schema-dir /home/sergio/cardano-db-sync/schema
+)
+${cmd[*]
 ```
 
-then created a service file `vim /etc/systemd/system/db-sync.service`:
+then created a service file `sudo vim /etc/systemd/system/db-sync.service`:
 ```bash
 [Service]
 ExecStart=/home/sergio/service-db-sync.sh
 Restart=on-failure
 RestartSec=5s
+User=sergio
 ```
 then we start/stop the service:
 ```bash
