@@ -1,5 +1,5 @@
 
-
+```
   142  vim service-db-sync.sh
   143  chmod +x service-db-sync.sh 
   144  cd /etc/systemd/system
@@ -9,7 +9,7 @@
   148  rpm -q man
   149  /usr/local/man systemd.service
   150  sudo vim db-sync.service
-
+```
 
 ```
 [Service]
