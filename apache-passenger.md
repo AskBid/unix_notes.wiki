@@ -4,7 +4,15 @@
 
 use only `bundle install`, not used `assets:precompile`
 instead of `passenger-config restart-app` I restarted apache with cmd below.
-
+to sum up:
+```
+cd /var/www/myapp/code
+git pull
+bundle install
+bundle exec rake db:migrate RAILS_ENV=production #not sure needed unless new migrations
+sudo systemctl restart apache2
+```
+----
 once deployed to start stop everything simply:
 ```bash
 sudo systemctl start apache2
