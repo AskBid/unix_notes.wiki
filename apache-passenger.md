@@ -2,6 +2,9 @@
 
 ### [Update Code - phusionpassenger](https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/ownserver/apache/oss/deploy_updates.html)
 
+use only `bundle install`, not used `assets:precompile`
+instead of `passenger-config restart-app` I restarted apache with cmd below.
+
 once deployed to start stop everything simply:
 ```bash
 sudo systemctl start apache2
