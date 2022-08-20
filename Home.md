@@ -16,6 +16,10 @@ df -h
 ## How To Check if a Port is Free
 this find a port by looking at the process name of cardano node, it is from gLiveVIew script
 ```
+sudo netstat -tulnp | grep ssh
+```
+***
+```
 cardanoport=$(ps -ef | grep "[c]ardano-node.*.port" | awk -F 'port ' '{print $2}' | awk 'NR==1{print $1}') # example value: 6000
 ```
 ```
